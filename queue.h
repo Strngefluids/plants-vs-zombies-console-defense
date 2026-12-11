@@ -1,18 +1,9 @@
 #ifndef QUEUE_H
 #define QUEUE_H
-
 #include "data.h"
 
-struct ZombieNode {
-    Zombie info;
-    ZombieNode* next;
-};
-
-struct Queue {
-    ZombieNode* front;
-    ZombieNode* rear;
-};
-
+struct ZombieNode { Zombie info; ZombieNode* next; };
+struct Queue { ZombieNode* front; ZombieNode* rear; };
 void createQueue(Queue& Q);
 bool isEmpty(const Queue& Q);
 ZombieNode* alokasiZombie(const Zombie& Z);
@@ -21,5 +12,4 @@ void enqueue(Queue& Q, const Zombie& Z);
 bool dequeue(Queue& Q, Zombie& Z);
 void viewQueue(const Queue& Q);
 void dealokasiQueue(Queue& Q);
-
 #endif
