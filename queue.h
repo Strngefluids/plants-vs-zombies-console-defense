@@ -13,7 +13,6 @@ struct Queue {
     ZombieNode* rear;
 };
 
-// Operasi primitif Queue
 void createQueue(Queue& Q);
 bool isEmpty(const Queue& Q);
 ZombieNode* alokasiZombie(const Zombie& Z);

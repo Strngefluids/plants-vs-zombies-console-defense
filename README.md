@@ -4,13 +4,11 @@ Simulasi sederhana berbasis console menggunakan C++ untuk Tugas Besar Struktur D
 
 ## Anggota Kelompok
 
-Isi bagian ini sesuai data kelompok yang sebenarnya sebelum repository dikumpulkan.
-
-| No. | Nama | NIM |
+|No.| Nama | NIM |
 |---:|---|---|
-| 1 | [Nama Anggota 1] | [NIM] |
-| 2 | [Nama Anggota 2] | [NIM] |
-| 3 | [Nama Anggota 3, jika ada] | [NIM] |
+| 1 | Muhamamad Nabil       | 103052500063 |
+| 2 | Akbar Anugrah Pratama | 103052530001 |
+| 3 | Hilal Aufa Azhar      | 103052530011 |
 
 ## Fitur Program
 
@@ -26,8 +24,6 @@ Isi bagian ini sesuai data kelompok yang sebenarnya sebelum repository dikumpulk
 
 1. **Queue (struktur data linier):** menyimpan zombie yang belum memasuki arena dengan prinsip FIFO (*First In, First Out*).
 2. **Multi Linked List (struktur data nonlinier):** menyimpan Lane sebagai parent dan Peashooter sebagai child pada masing-masing Lane.
-
-Node Queue dan Multi Linked List dibuat dan dikelola secara manual menggunakan pointer. Program tidak menggunakan `std::queue`, `std::list`, atau `std::vector` untuk menggantikan implementasi ADT.
 
 ## Aturan Permainan
 
@@ -62,24 +58,6 @@ Node Queue dan Multi Linked List dibuat dan dikelola secara manual menggunakan p
 - Compiler C++ yang mendukung C++11 atau lebih baru.
 - Contoh compiler: `g++`.
 
-## Cara Kompilasi dan Menjalankan
-
-Jalankan perintah berikut dari direktori proyek.
-
-### Linux / macOS / terminal yang mendukung g++
-
-```bash
-g++ -std=c++11 -Wall -Wextra -pedantic main.cpp queue.cpp multilist.cpp game.cpp -o pvz
-./pvz
-```
-
-### Windows PowerShell
-
-```powershell
-g++ -std=c++11 -Wall -Wextra -pedantic main.cpp queue.cpp multilist.cpp game.cpp -o pvz.exe
-.\pvz.exe
-```
-
 ## Skenario Pengujian yang Disarankan
 
 1. Pilih menu untuk melihat antrean dan pastikan zombie awal tampil.
@@ -89,7 +67,3 @@ g++ -std=c++11 -Wall -Wextra -pedantic main.cpp queue.cpp multilist.cpp game.cpp
 5. Coba menanam pada kolom 0 atau 6, dan coba menanam dua kali pada petak yang sama untuk menguji validasi.
 6. Biarkan zombie bergerak sampai mencapai rumah untuk menguji kondisi kalah.
 7. Kalahkan seluruh zombie untuk menguji kondisi menang.
-
-## Catatan
-
-Jumlah zombie, nilai HP, dan Lane tujuan pada program merupakan data skenario simulasi untuk pengujian, bukan klaim statistik resmi dari game asli. Laporan akhir harus disesuaikan dengan implementasi dan hasil pengujian yang benar-benar dilakukan kelompok.
