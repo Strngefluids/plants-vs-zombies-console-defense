@@ -2,5 +2,6 @@
 *.exe
 pvz
 pvz.exe
+test_pvz
 .vscode/
 .idea/
