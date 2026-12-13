@@ -11,17 +11,14 @@ struct GameState {
     bool adaZombieAktif;
     int giliran;
     int nextPlantId;
-    int sun;
     bool gameSelesai;
     bool menang;
 };
 
 void inisialisasiGame(GameState& game);
-void tampilkanStatusPemain(const GameState& game);
 void tampilkanZombieAktif(const GameState& game);
-bool tanamTanaman(GameState& game, int jenis, int nomorLane, int kolom);
+bool tanamPeashooter(GameState& game, int nomorLane, int kolom);
 bool galiTanaman(GameState& game, int nomorLane, int kolom);
-bool upgradeTanaman(GameState& game, int nomorLane, int kolom);
 int hitungTotalDamage(const GameState& game);
 void prosesGiliran(GameState& game);
 void bebaskanMemori(GameState& game);
