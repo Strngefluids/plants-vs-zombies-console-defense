@@ -13,14 +13,13 @@ struct Queue {
     ZombieNode* rear;
 };
 
-// Operasi primitif Queue.
+// Operasi primitif Queue
 void createQueue(Queue& Q);
 bool isEmpty(const Queue& Q);
 ZombieNode* alokasiZombie(const Zombie& Z);
 void dealokasiZombie(ZombieNode* P);
 void enqueue(Queue& Q, const Zombie& Z);
 bool dequeue(Queue& Q, Zombie& Z);
-bool frontQueue(const Queue& Q, Zombie& Z);
 void viewQueue(const Queue& Q);
 void dealokasiQueue(Queue& Q);
 

@@ -1,5 +1,4 @@
 #include "queue.h"
-
 #include <iostream>
 #include <new>
 
@@ -30,7 +29,7 @@ void dealokasiZombie(ZombieNode* P) {
 void enqueue(Queue& Q, const Zombie& Z) {
     ZombieNode* P = alokasiZombie(Z);
     if (P == nullptr) {
-        cout << "Memori untuk zombie tidak cukup.\n";
+        cout << "Gagal mengalokasikan memori untuk zombie.\n";
         return;
     }
 
@@ -60,15 +59,6 @@ bool dequeue(Queue& Q, Zombie& Z) {
     return true;
 }
 
-bool frontQueue(const Queue& Q, Zombie& Z) {
-    if (isEmpty(Q)) {
-        return false;
-    }
-
-    Z = Q.front->info;
-    return true;
-}
-
 void viewQueue(const Queue& Q) {
     if (isEmpty(Q)) {
         cout << "Antrean zombie kosong.\n";
@@ -78,15 +68,14 @@ void viewQueue(const Queue& Q) {
     ZombieNode* P = Q.front;
     int nomor = 1;
 
-    cout << "\n=== JADWAL ZOMBIE DALAM QUEUE ===\n";
+    cout << "\n=== ANTREAN ZOMBIE ===\n";
     while (P != nullptr) {
-        cout << nomor++ << ". ID: " << P->info.idZombie
+        cout << nomor << ". ID: " << P->info.idZombie
              << " | Nama: " << P->info.namaZombie
              << " | HP: " << P->info.hp
-             << " | Damage: " << P->info.damage
-             << " | Lane: " << P->info.barisTarget
-             << " | Muncul pada giliran: " << P->info.giliranMuncul << '\n';
+             << " | Target Lane: " << P->info.barisTarget << '\n';
         P = P->next;
+        nomor++;
     }
 }
 

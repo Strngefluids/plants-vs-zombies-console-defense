@@ -1,7 +1,22 @@
-*.o
-*.exe
+# Executable hasil kompilasi
 pvz
 pvz.exe
-test_pvz
+*.out
+
+# File object dan debug
+*.o
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.dSYM/
+
+# Pengaturan editor/IDE lokal
 .vscode/
 .idea/
+*.user
+*.suo
+
+# File sistem operasi
+.DS_Store
+Thumbs.db

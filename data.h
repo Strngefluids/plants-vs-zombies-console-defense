@@ -4,15 +4,13 @@
 #include <string>
 using std::string;
 
-// Data zombie sebelum muncul dan ketika sedang aktif di arena.
+// Data zombie yang disimpan di Queue dan digunakan saat zombie aktif.
 struct Zombie {
     int idZombie;
     string namaZombie;
     int hp;
-    int damage;
     int barisTarget;
     int kolom;
-    int giliranMuncul;
 };
 
 #endif
